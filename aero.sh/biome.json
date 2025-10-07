@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "extends": ["../AeroSandbox/base.biome.json"],
+  "formatter": {
+		"enabled": true,
+		"indentStyle": "tab",
+		"indentWidth": 4,
+		"ignore": []
+	},
+  "javascript": {
+    "formatter": {
+      "indentStyle": "tab",
+      "indentWidth": 4
+    }
+  },
+  "typescript": {
+    "formatter": {
+      "indentStyle": "tab",
+      "indentWidth": 4
+    }
+  },
+  "tsx": {
+    "formatter": {
+      "indentStyle": "tab",
+      "indentWidth": 4
+    }
+  }
+}
